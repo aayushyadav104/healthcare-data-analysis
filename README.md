@@ -74,4 +74,4 @@ This project was completed collaboratively with fellow interns. We worked togeth
 
 ## Dashboard Preview
 
-![Healthcare Dashboard](./healthcare%20dashboard.png)
+![Healthcare Dashboard](./healthcare%20dashboard%20.png)
