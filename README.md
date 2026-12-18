@@ -37,3 +37,41 @@ To use SQL queries to extract meaningful insights from healthcare data and suppo
 
 ## Author
 Master's Student in Data Science | Aspiring Data Analyst
+
+
+## Internship Project
+
+**Company:** Ai Variant  
+**Role:** Data Analyst Intern  
+**Project Type:** Team Project  
+**Domain:** Healthcare Analytics
+
+### Project Overview
+This project was developed collaboratively during my Data Analyst internship at Ai Variant. Our team analysed healthcare data to generate meaningful insights using SQL and Power BI.
+
+### Tools & Technologies
+- SQL / MySQL
+- Power BI
+- Microsoft Excel
+
+### Key Analysis Areas
+- Patient demographics
+- Doctor analysis
+- Hospital visit trends
+- Laboratory test analysis
+- Treatment cost analysis
+- Follow-up analysis
+
+### Team Collaboration
+This project was completed collaboratively with fellow interns. We worked together on data analysis, SQL queries, dashboard development and visualization.
+
+### Learning Outcomes
+- Practical experience with healthcare datasets
+- SQL querying and data analysis
+- Power BI dashboard development
+- Data visualization
+- Team collaboration and problem-solving
+
+## Dashboard Preview
+
+![Healthcare Dashboard](./healthcare%20dashboard.png)
